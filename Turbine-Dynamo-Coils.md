@@ -27,15 +27,15 @@ The coils that can be crafted using 1000 mB of the fluid can be crafted in a cra
 |Glowstone|1 Magnesium and 2 Copper|108%||
 |Nether Brick|2 Gold|107%||
 |Obsidian|1 Carobbiite and 1 Silver|107%||
-|Eutectic NaK|2 Axial Connectors|101%|Liquid Coil.|
-|Corium|1 Connector|95%|Liquid Coil. Emits 15 uRad/t.|
+|Eutectic NaK|2 Axial Connectors|101%|Liquid Coil. 1000mb of eutectic NaK|
+|Corium|1 Connector|95%|Liquid Coil.1000mb of Corium. Emits 15 uRad/t.|
 |Endstone|2 Connectors and 1 Magnesium|117%||
 |Prismarine|1 Beryllium and 1 Connector|108%||
 |Purpur|1 Eutectic NaK|106%||
 |Lead|1 Nether Brick and 1 Silver|114%||
 |Manganese|1 Arsenic and 1 Villiaumite|111%||
-|Liquid Nitrogen|1 Prismarine|112%|Liquid Coil.|
-|Liquid Helium|Exactly 3 Copper|109%|Liquid Coil.|
+|Liquid Nitrogen|1 Prismarine|112%|Liquid Coil. 1000mb of liquid Nitrogen|
+|Liquid Helium|Exactly 3 Copper|109%|Liquid Coil. 1000mb of liquid Helium|
 |Cryo-stabilized|4 Magnesium|130%|Crafts with Cryotheum dust or 1000 mB of gelid Cryotheum.|
 |Enderium|4 Connectors|109%|Crafts with 6 Enderium ingots or 864 mB of molten Enderium.|
 |Slimy|1 Obsidian|115%||
