@@ -4,13 +4,13 @@ The Th/DU stators use the stator blade, the Np/Pu blades use the steel blade, th
 
 ## Rotor blade stats
 
-|Blade Name|Efficiency|Expansion|Radiation|
-|----|----|----|----|
-|Th Stator|0%|65%|840 nRad/t|
-|DU Stator|0%|70%|20 nRad/t|
-|Np Blade|104%|147%|40 nRad/t|
-|Pu Blade|107%|153%|240 nRad/t|
-|Am Blade|114%|167%|1 uRad/t|
-|Cm Blade|117%|173%|1 uRad/t|
-|Bk Blade|125%|190%|6 uRad/t|
-|Cf Blade|130%|200%|30 uRad/t|
+|Blade Name|Efficiency|Expansion|Radiation|Upgrade from|
+|----|----|----|----|----|
+|Th Stator|0%|65%|840 nRad/t|Stator|
+|DU Stator|0%|70%|20 nRad/t|Stator|
+|Np Blade|104%|147%|40 nRad/t|Steel Blade|
+|Pu Blade|107%|153%|240 nRad/t|Steel Blade|
+|Am Blade|114%|167%|1 uRad/t|extreme Blade|
+|Cm Blade|117%|173%|1 uRad/t|extreme Blade|
+|Bk Blade|125%|190%|6 uRad/t|SiC Blade
+|Cf Blade|130%|200%|30 uRad/t|SiC Blade|
