@@ -1,0 +1,16 @@
+## Rotor blade crafting recipes
+Blades are crafted in sets of 3. In the top 3 and bottom 3 slots, place the isotope of the rotor blade, and in the middle slots, the blades.
+The Th/DU stators use the stator blade, the Np/Pu blades use the steel blade, the Am/Cm use the extreme alloy blade, and the Bk/Cf use the SiC-SiC CMC blade.
+
+## Rotor blade stats
+
+|Blade Name|Efficiency|Expansion|Radiation|
+|----|----|----|----|
+|Th Stator|0%|65%|840 nRad/t|
+|DU Stator|0%|70%|20 nRad/t|
+|Np Blade|104%|147%|40 nRad/t|
+|Pu Blade|107%|153%|240 nRad/t|
+|Am Blade|114%|167%|1 uRad/t|
+|Cm Blade|117%|173%|1 uRad/t|
+|Bk Blade|125%|190%|6 uRad/t|
+|Cf Blade|130%|200%|30 uRad/t|
