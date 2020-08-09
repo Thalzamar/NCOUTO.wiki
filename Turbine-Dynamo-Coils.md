@@ -28,7 +28,7 @@ The coils that can be crafted using 1000 mB of the fluid can be crafted in a cra
 |Nether Brick|2 Gold|107%||
 |Obsidian|1 Carobbiite and 1 Silver|107%||
 |Eutectic NaK|2 Axial Connectors|101%|Liquid Coil. 1000mb of eutectic NaK|
-|Corium|1 Connector|95%|Liquid Coil. 1000mb of Corium. Emits 15 uRad/t.|
+|Corium|1 Connector|95%|Liquid Coil. 1000mb of Corium.         Emits 15 uRad/t.|
 |Endstone|2 Connectors and 1 Magnesium|117%||
 |Prismarine|1 Beryllium and 1 Connector|108%||
 |Purpur|1 Eutectic NaK|106%||
