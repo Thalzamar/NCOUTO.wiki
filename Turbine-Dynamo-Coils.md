@@ -2,6 +2,7 @@
 
 Almost all coils are crafted like the default ones, but with the respective material in the top 3 and bottom 3 slots.
 Some coils are crafted in the Fluid Infuser, infusing the Unfinished Dynamo Coil (uses glass as its material) and some liquid (1000 mB unless specified otherwise).
+The coils that can be crafted using 1000 mB of the fluid can be crafted in a crafting table too, if the recipes are uncommented in the NCOUTO-Crafting-Recipes.zs file.
 
 ## Coil Stats
 |**Coil Name**|**Rule**|**Conductivity Mult**|**Additional Info**|
