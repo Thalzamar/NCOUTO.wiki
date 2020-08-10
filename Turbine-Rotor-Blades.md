@@ -22,4 +22,4 @@ All blades use 4 of the basic blade and 1152 mb (8 ingots) of the molten isotope
 |Am Blade|114%|167%|1 mRad/t|Extreme Blade|
 |Cm Blade|117%|173%|1 mRad/t|Extreme Blade|
 |Bk Blade|123%|190%|6 mRad/t|SiC Blade
-|Cf Blade|130%|220%|30 mRad/t|SiC Blade|
+|Cf Blade|127%|220%|30 mRad/t|SiC Blade|
