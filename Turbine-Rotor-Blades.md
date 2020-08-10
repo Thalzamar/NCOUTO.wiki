@@ -1,6 +1,15 @@
 ## Rotor blade crafting recipes
-Blades are crafted in sets of 3. In the top 3 and bottom 3 slots, place the isotope of the rotor blade, and in the middle slots, the blades.
-The Th/DU stators use the stator blade, the Np/Pu blades use the steel blade, the Am/Cm use the extreme alloy blade, and the Bk/Cf use the SiC-SiC CMC blade.
+All blades use 4 of the basic blade and 1152 mb (8 ingots) of the molten isotopes to make 4 upgraded blades.
+|Upgraded Blade|Basic Blade|Isotope Used|Process Radiation|
+|----|----|----|----|
+|Th Stator|Stator|TBU Fuel|3.15 uRad/t|
+|DU Stator|Stator|Uranium-238|2 nRad/t|
+|Np Blade|Steel Blade|Neptunium-237|4 uRad/t|
+|Pu Blade|Steel Blade|Plutonium-242|24 uRad/t|
+|Am Blade|Extreme Blade|Americium-243|1 mRad/t|
+|Cm Blade|Extreme Blade|Curium-246|1 mRad/t|
+|Bk Blade|SiC Blade|Berkelium-247|6 mRad/t|
+|Cf Blade|SiC Blade|Californium-250|3 Rad/t|
 
 ## Rotor blade stats
 
@@ -10,7 +19,7 @@ The Th/DU stators use the stator blade, the Np/Pu blades use the steel blade, th
 |DU Stator|0%|70%|20 nRad/t|Stator|
 |Np Blade|104%|147%|40 nRad/t|Steel Blade|
 |Pu Blade|107%|153%|240 nRad/t|Steel Blade|
-|Am Blade|114%|167%|1 mRad/t|extreme Blade|
-|Cm Blade|117%|173%|1 mRad/t|extreme Blade|
-|Bk Blade|125%|190%|6 mRad/t|SiC Blade
-|Cf Blade|130%|200%|30 mRad/t|SiC Blade|
+|Am Blade|114%|167%|1 mRad/t|Extreme Blade|
+|Cm Blade|117%|173%|1 mRad/t|Extreme Blade|
+|Bk Blade|123%|190%|6 mRad/t|SiC Blade
+|Cf Blade|130%|220%|30 mRad/t|SiC Blade|
