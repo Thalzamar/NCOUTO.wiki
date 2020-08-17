@@ -40,4 +40,7 @@ The coils that can be crafted using 1000 mB of the fluid can be crafted in a cra
 |Enderium|4 Connectors|109%|Crafts with 6 Enderium ingots (for 2) or 432 mB of molten Enderium.|
 |Slimy|1 Obsidian|115%||
 |Tin|2 Graphite|109%||
+|Chromium|1 Redstone|110%|QMD Coil.|
+|Cobalt|2 Redstone|115%|QMD Coil.|
+|Hafnium|2 Axial Redstone|120%|QMD Coil.|
 
