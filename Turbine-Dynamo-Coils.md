@@ -43,5 +43,8 @@ The coils that can be crafted using 1000 mB of the fluid can be crafted in a cra
 |Chromium|1 Redstone|110%|QMD Coil.|
 |Cobalt|2 Redstone|115%|QMD Coil. (Can be crafted with Tinkers' Cobalt too, but only if QMD exists)|
 |Hafnium|2 Axial Redstone|120%|QMD Coil.|
-|Neodymium|1 Quartz|122%|QMD Coil.
+|Neodymium|1 Quartz|122%|QMD Coil.|
+|Calcium|2 Beryllium|105%|QMD Coil.|
+|Nickel|1 Graphite and 1 Copper|108%|QMD Coil.|
+|Niobium|1 Manganese|110%|QMD Coil.|
 
