@@ -15,7 +15,7 @@ The coils that can be crafted using 1000 mB of the fluid can be crafted in a cra
 |Emerald|1 Graphite and 1 Lapis|118%||
 |Diamond|2 Axial Graphite and 2 Axial Copper|122%||
 |Villiaumite|Exactly 2 Axial Copper|116%||
-|Fluorite|1 Graphite and 1 Magnesium|117%||
+|Fluorite|1 Graphite and 1 Magnesium|112%||
 |Carobbiite|1 Gold and 1 Redstone|121%||
 |Hard Carbon|2 Axial Villiaumite|122%||
 |Zircaloy|1 Hard Carbon|120%||
