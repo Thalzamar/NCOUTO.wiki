@@ -14,7 +14,7 @@ All blades use 4 of the basic blade and 1152 mb (8 ingots) of the molten isotope
 ## Rotor blade stats
 
 |Blade Name|Efficiency|Expansion|Radiation|Upgrade from|needs Mod|
-|----|----|----|----|----|
+|----|----|----|----|----|----|
 |Th Stator|0%|65%|840 nRad/t|Stator|
 |DU Stator|0%|70%|20 nRad/t|Stator|
 |Nio-steel Blade|100%|130%|0 Rad/t|Steel Blade|QMD|
