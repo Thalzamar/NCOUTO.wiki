@@ -40,11 +40,22 @@ The coils that can be crafted using 1000 mB of the fluid can be crafted in a cra
 |Enderium|4 Connectors|109%|Crafts with 6 Enderium ingots (for 2) or 432 mB of molten Enderium.|
 |Slimy|1 Obsidian|115%||
 |Tin|2 Graphite|109%||
-|Chromium|1 Redstone|110%|QMD Coil.|
-|Cobalt|2 Redstone|115%|QMD Coil. (Can be crafted with Tinkers' Cobalt too, but only if QMD exists)|
-|Hafnium|2 Axial Redstone|120%|QMD Coil.|
-|Neodymium|1 Quartz|122%|QMD Coil.|
-|Calcium|2 Beryllium|105%|QMD Coil.|
-|Nickel|1 Graphite and 1 Copper|108%|QMD Coil.|
-|Niobium|1 Manganese|110%|QMD Coil.|
+
+
+## QMD Coils
+Coils enabled when QMD is installed
+|**Coil Name**|**Rule**|**Conductivity Mult**|
+|--------|-------|------|
+|Chromium|1 Redstone|110%|
+|Cobalt|2 Redstone|115%|
+|Hafnium|2 Axial Redstone|120%|
+|Neodymium|1 Quartz|122%|
+|Calcium|2 Beryllium|110%|
+|Nickel|1 Graphite and 1 Copper|108%|
+|Niobium|1 Manganese|110%|
+|Osmium|1 Silver|110%|
+|Platinum|2 Axial Gold|108%|
+|Potassium|1 Purpur and 1 Copper|109%|
+|Sodium|1 Liquid Helium and 1 Liquid Nitrogen|113%|
+|Strontium|2 Axial Graphite|114%|
 
