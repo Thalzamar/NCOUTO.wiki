@@ -4,7 +4,7 @@ Almost all coils are crafted like the default ones, but with the respective mate
 Some coils are crafted in the Fluid Infuser, infusing the Unfinished Dynamo Coil (uses glass as its material) and some liquid (1000 mB unless specified otherwise).
 The coils that can be crafted using 1000 mB of the fluid can be crafted in a crafting table too, if the recipes are uncommented in the NCOUTO-Crafting-Recipes.zs file.
 
-## Coil Stats
+## NCO Coils
 |**Coil Name**|**Rule**|**Conductivity Mult**|**Additional Info**|
 |--------|-------|------|-------|
 |Unfinished Coil|1 of any Coil|10%|Crafting ingredient for liquid Coils.|
@@ -59,4 +59,12 @@ Coils enabled when QMD is installed
 |Potassium|1 Purpur and 1 Copper|109%|
 |Sodium|1 Liquid Helium and 1 Liquid Nitrogen|113%|
 |Strontium|2 Axial Graphite|114%|
+|Titanium|2 Axial Strontium and 1 Copper|125%|
+|Tungsten|1 Titanium|120%|
+
+## Trinity Coils
+|Coil Name|Rule|Conductivity Mult|
+|----|----|----|
+|Baratol|1 Magnesium and 1 Gold|104%|
+|Witherite|2 Lithium|109%|
 
