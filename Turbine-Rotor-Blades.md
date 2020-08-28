@@ -18,12 +18,12 @@ All blades use 4 of the basic blade and 1152 mb (8 ingots) of the molten isotope
 |Trinitite Stator|0%|60%|800 uRad/t|Stator|Trinity|
 |Th Stator|0%|65%|840 nRad/t|Stator|
 |DU Stator|0%|70%|20 nRad/t|Stator|
-|Nio-steel Blade|100%|130%|0 Rad/t|Steel Blade|QMD|
-|Np Blade|104%|147%|40 nRad/t|Steel Blade|
-|Pu Blade|107%|153%|240 nRad/t|Steel Blade|
-|Nio-extreme Blade|110%|150%|0 Rad/t|Extreme Blade|QMD|
-|Am Blade|114%|167%|1 mRad/t|Extreme Blade|
-|Cm Blade|117%|173%|1 mRad/t|Extreme Blade|
-|Nio-SiC Blade|120%|170%|0 Rad/t|SiC Blade|QMD|
+|Nio-steel Blade|100%|135%|0 Rad/t|Steel Blade|QMD|
+|Np Blade|103%|145%|40 nRad/t|Steel Blade|
+|Pu Blade|106%|150%|240 nRad/t|Steel Blade|
+|Nio-extreme Blade|110%|155%|0 Rad/t|Extreme Blade|QMD|
+|Am Blade|113%|165%|1 mRad/t|Extreme Blade|
+|Cm Blade|116%|170%|1 mRad/t|Extreme Blade|
+|Nio-SiC Blade|120%|175%|0 Rad/t|SiC Blade|QMD|
 |Bk Blade|123%|190%|6 mRad/t|SiC Blade|
 |Cf Blade|127%|220%|30 mRad/t|SiC Blade|
