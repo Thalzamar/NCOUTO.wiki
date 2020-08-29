@@ -19,7 +19,7 @@ Ultralight blades involve a more complicated crafting process, which includes us
 
 **__How to craft:__**
 
-Step 1: Gather Magnesium-24 and Cobalt-60 from isotope separating Magnesium and Cobalt ingots, and alloy the Mg-24 + Co-60 into Elektron-60 ingots.
+Step 1: Gather Magnesium-24 by isotope seperating Magnesium Ingots and Cobalt-60 by irradiating Cobalt ingots in a Fission Reactor, then alloy the Mg-24 + Co-60 into Elektron-60 ingots.
 
 Step 2: Craft Turbine Rotor Blade Actinide cores using one of every base NCO blade, 2 Elektron-60 ingots and a HSLA Steel ingot.
 
