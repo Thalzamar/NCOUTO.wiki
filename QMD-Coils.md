@@ -1,4 +1,6 @@
-Coils enabled when QMD is installed
+## QMD Coils
+Coils enabled when QMD is installed.
+
 |**Coil Name**|**Rule**|**Conductivity Mult**|
 |--------|-------|------|
 |Chromium|1 Redstone|110%|
