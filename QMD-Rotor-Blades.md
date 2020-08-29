@@ -41,7 +41,7 @@ Step 4: Craft the Ultralight blade molds using one Unwieldy blade in each corner
 
 |Blade Name|Base Unwieldy Blade|
 |----|----|
-|Ultralight EdelStahl|Elektron-90|
+|Ultralight Edelstahl|Elektron-90|
 |Ultralight Edle Elektronlegierung|Elektron-192|
 |Ultralight Matrix-Legierung|Elektron-231|
 
@@ -49,6 +49,6 @@ Step 5: Bombard the blade molds in a target chamber using 100k particle units (p
 The final stats of the blades:
 |Blade Name|Expansion|Efficiency|
 |----|----|----|
-|Ultralight EdelStahl|125%|150%|
+|Ultralight Edelstahl|125%|150%|
 |Ultralight Edle Elektronlegierung|150%|150%|
 |Ultralight Matrix-Legierung|175%|150%|
