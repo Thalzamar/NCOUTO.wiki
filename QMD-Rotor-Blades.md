@@ -6,7 +6,10 @@ QMD has two tiers of blades, the Niobium Alloy Blades and the Ultralight Blades.
 ### Niobium Alloy Blades
 Niobium Alloy Blades are crafted in sets of 4, by placing 1 base NC blade in each corner, and filling the rest of the slots with Niobium Ingots.
 The Niobium Alloy Blades are an upgrade to the base NC blades, with a lower expansion coefficient but same efficiency.
-(insert example recipe)
+
+![](https://cdn.discordapp.com/attachments/745257089357709402/749373269119074304/elektron-192-recipe.png)
+
+Nio-Steel crafting recipe
 
 |Blade Name|Base NC Blade|Expansion|Efficiency|
 |----|----|----|----|
