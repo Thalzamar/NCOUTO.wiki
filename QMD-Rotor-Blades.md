@@ -45,7 +45,7 @@ Step 4: Craft the Ultralight blade molds using one Unwieldy blade in each corner
 |Ultralight Edle Elektronlegierung|Elektron-192|
 |Ultralight Matrix-Legierung|Elektron-231|
 
-Step 5: Bombard the blade molds in a target chamber using 100k particle units (pu) of protons, with an energy of 10-11 MeV, to get the actual blades.
+Step 5: Bombard the blade molds in a target chamber using 100k particle units (pu) of protons, with an energy of 10-11 MeV and a Focus of 15 to get the actual blades.
 The final stats of the blades:
 |Blade Name|Expansion|Efficiency|
 |----|----|----|
