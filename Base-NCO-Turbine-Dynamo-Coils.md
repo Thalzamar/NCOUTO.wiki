@@ -1,11 +1,17 @@
 ## Coil Crafting Recipes
 
-Almost all coils are crafted like the default ones, but with the respective material in the top 3 and bottom 3 slots.
-Some coils are crafted in the Fluid Infuser, infusing the Unfinished Dynamo Coil (uses glass as its material) and some liquid (1000 mB unless specified otherwise).
-The coils that can be crafted using 1000 mB of the fluid can be crafted in a crafting table too, if the recipes are uncommented in the NCOUTO-Crafting-Recipes.zs file.
+All coils are crafted like the default coils, the liquid coils are crafted in a Fluid Infuser machine using some liquid (see notes for how much liquid is required). A couple recipes are listed below:
 
-## NCO Coils
-|**Coil Name**|**Rule**|**Conductivity Mult**|**Additional Info**|
+![](https://cdn.discordapp.com/attachments/745257089357709402/749327110967132220/elektron-192-recipe.png)
+
+*Example crafting recipe for Redstone coil*
+
+![](https://cdn.discordapp.com/attachments/745257089357709402/749327885667532920/elektron-192-recipe.png)
+
+*Example crafting recipe for NaK Coil*
+
+## Coil Stats and Rules
+|Coil Name|Rule|Conductivity Mult|Additional Info|
 |--------|-------|------|-------|
 |Unfinished Coil|1 of any Coil|10%|Crafting ingredient for liquid Coils.|
 |Redstone|1 Silver and 1 Copper|120%||
@@ -42,29 +48,4 @@ The coils that can be crafted using 1000 mB of the fluid can be crafted in a cra
 |Tin|2 Graphite|109%||
 |S'more|1 Thermoconducting|120%||
 
-
-## QMD Coils
-Coils enabled when QMD is installed
-|**Coil Name**|**Rule**|**Conductivity Mult**|
-|--------|-------|------|
-|Chromium|1 Redstone|110%|
-|Cobalt|2 Redstone|115%|
-|Hafnium|2 Axial Redstone|120%|
-|Neodymium|1 Quartz|122%|
-|Calcium|2 Beryllium|110%|
-|Nickel|1 Graphite and 1 Copper|108%|
-|Niobium|1 Manganese|110%|
-|Osmium|1 Silver|110%|
-|Platinum|2 Axial Gold|108%|
-|Potassium|1 Purpur and 1 Copper|109%|
-|Sodium|1 Liquid Helium and 1 Liquid Nitrogen|113%|
-|Strontium|2 Axial Graphite|114%|
-|Titanium|2 Axial Strontium and 1 Copper|125%|
-|Tungsten|1 Titanium|120%|
-
-## Trinity Coils
-|Coil Name|Rule|Conductivity Mult|
-|----|----|----|
-|Baratol|1 Magnesium and 1 Gold|104%|
-|Witherite|2 Lithium|109%|
 
