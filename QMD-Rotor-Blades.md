@@ -3,6 +3,8 @@ Here is a list of all the blades that register when QMD is installed.
 
 QMD has two tiers of blades, the Niobium Alloy Blades and the Ultralight Blades.
 
+QMD also adds an Elektron-60 Alloy Stator (to obtain Elektron-60 look below) with 80% expansion coefficient
+
 ### Niobium Alloy Blades
 Niobium Alloy Blades are crafted in sets of 4, by placing 1 base NC blade in each corner, and filling the rest of the slots with Niobium Ingots.
 The Niobium Alloy Blades are an upgrade to the base NC blades, with a lower expansion coefficient but same efficiency.
