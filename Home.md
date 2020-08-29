@@ -9,4 +9,4 @@ In this wiki you can find the stats for the coils and turbine blades the addon a
 
 ## QMD Content:
 
-![](https://cdn.discordapp.com/attachments/749348880629628939/749349041929977946/unknown.png)
+![](https://cdn.discordapp.com/attachments/749348880629628939/749350350301167716/unknown.png)
