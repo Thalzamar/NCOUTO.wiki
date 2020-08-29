@@ -15,4 +15,6 @@ The witherite coil requires witherite gems to craft, and the baratol coil requir
 |----|----|----|----|
 |Trinitite Stator|60%|0%|800 uRad/t|
 
-(crafting recipe image to be added Soon™)
+Crafting Recipe: A stator in each corner, a trinitite block in the middle and trinitite shards in the remaining slots
+
+![](https://cdn.discordapp.com/attachments/745257089357709402/749370333957586967/elektron-192-recipe.png)
