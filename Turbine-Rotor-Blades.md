@@ -22,15 +22,15 @@ All blades use 4 of the basic blade and 1152 mb (8 ingots) of the molten isotope
 |Elektron90 Blade|100%|85%|0 Rad/t|Nio-Steel|QMD|
 |Elektron192 Blade|105%|90%|0 Rad/t|Nio-Extreme|QMD|
 |Elektron231 Blade|110%|95%|0 Rad/t|Nio-SiC|QMD|
-|Edelstahl Blade|110%|125%|0 Rad/t|Blade-Core|QMD|
+|Edelstahl Blade|150%|125%|0 Rad/t|Blade-Core|QMD|
 |Nio-Steel Blade|100%|135%|0 Rad/t|Steel Blade|QMD|
 |Np Blade|103%|145%|40 nRad/t|Steel Blade|
 |Pu Blade|106%|150%|240 nRad/t|Steel Blade|
-|Edle Legierung Blade|140%|150%|0 Rad/t|Blade-Core|QMD|
+|Edle Legierung Blade|150%|150%|0 Rad/t|Blade-Core|QMD|
 |Nio-Extreme Blade|110%|155%|0 Rad/t|Extreme Blade|QMD|
 |Am Blade|113%|165%|1 mRad/t|Extreme Blade|
 |Cm Blade|116%|170%|1 mRad/t|Extreme Blade|
 |Nio-SiC Blade|120%|175%|0 Rad/t|SiC Blade|QMD|
-|Matrix Blade|140%|175%|0 Rad/t|Blade-Core|QMD|
+|Matrix Blade|150%|175%|0 Rad/t|Blade-Core|QMD|
 |Bk Blade|123%|190%|6 mRad/t|SiC Blade|
 |Cf Blade|127%|220%|30 mRad/t|SiC Blade|
