@@ -1,9 +1,10 @@
 # Welcome to the NCOUTO wiki!
 
+In this wiki you can find the stats for the coils and turbine blades the addon adds for NuclearCraft: Overhauled.
+
+
 ## Base NCO Content with Heat-Sinks they are based on / Isotopes for Rotors:
 ![](https://cdn.discordapp.com/attachments/736405649675518053/742405293735936060/Everything.png)
-
-In this wiki you can find the stats for the coils and turbine blades the addon adds for NuclearCraft: Overhauled.
 
 
 ## QMD Content:
