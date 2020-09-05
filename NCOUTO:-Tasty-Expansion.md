@@ -1,6 +1,6 @@
 # Edible Expansion
 
-The edible expansion is the portion of NCOUTO that adds some extra foods to the addon plus some blades using these foods! In this page you will find the stats for all the blades and the content added by the expansion. Note that this comes from base NCOUTO, no additional mods are needed!
+The tasty expansion is the portion of NCOUTO that adds some extra foods to the addon plus some blades using these foods! In this page you will find the stats for all the blades and the content added by the expansion. Note that this comes from base NCOUTO, no additional mods are needed!
 
 ## Pancake Blades
 The pancake blades have their name because they work perfectly for "pancake" turbines, that is, turbines with a 1-long shaft.
