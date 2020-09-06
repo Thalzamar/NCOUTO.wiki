@@ -27,7 +27,7 @@ All coils are crafted like the default coils, the liquid coils are crafted in a 
 |Zircaloy|1 Hard Carbon|120%||
 |Thermoconducting|1 Magnesium and 1 Aluminum|135%||
 |Iron|1 Magnesium and 1 Bearing|97%||
-|Boron|2 Axial Iron|111%||
+|Boron|2 Iron|111%||
 |Arsenic|1 Iron or 3 Graphite|109%||
 |Quartz|2 Axial Silver|128%||
 |Glowstone|1 Magnesium and 2 Copper|108%||
