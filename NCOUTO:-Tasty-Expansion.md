@@ -13,6 +13,7 @@ Every blade is crafted by surrounding a base NCO blade with pancakes!
 |SiC-SiC Ceramic Matrix Cake|SiC-SiC CMC|105%|1600%|SuperCritical Steam (Moar Reactor Functionality addon by QuantumTraverse)|
 |Hard Carbon Cake|Hard Carbon*|105%|300%|CO2, Helium (with Steelcake) *requires MRF addon*|
 |Thermoconducting Cake|Thermoconducting*|105%|500%|Argon *requires MRF addon & QMD*|
+
 *HC blade is crafted in alloy smelter using 2 HC alloy ingots and 1 Steel blade, TC blade is the same, with TC ingots instead.
 
 ## Foods
