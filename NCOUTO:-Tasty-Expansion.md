@@ -6,11 +6,14 @@ The tasty expansion is the portion of NCOUTO that adds some extra foods to the a
 The pancake blades have their name because they work perfectly for "pancake" turbines, that is, turbines with a 1-long shaft.
 Every blade is crafted by surrounding a base NCO blade with pancakes!
 
-|Blade Name|Base Blade|Efficiency|Expansion|Ideal Steam|
+|Blade Name|Base Blade|Efficiency|Expansion|Ideal Fuel|
 |---|---|---|---|---|
 |Steelcake|Steel|105%|200%|Steam (from any other mod), Low Pressure Steam|
 |Extremecake|Extreme|105%|400%|High Pressure Steam|
 |SiC-SiC Ceramic Matrix Cake|SiC-SiC CMC|105%|1600%|SuperCritical Steam (Moar Reactor Functionality addon by QuantumTraverse)|
+|Hard Carbon Cake|Hard Carbon*|105%|300%|CO2, Helium (with Steelcake) *requires MRF addon*|
+|Thermoconducting Cake|Thermoconducting*|105%|500%|Argon *requires MRF addon & QMD*|
+*HC blade is crafted in alloy smelter using 2 HC alloy ingots and 1 Steel blade, TC blade is the same, with TC ingots instead.
 
 ## Foods
 
