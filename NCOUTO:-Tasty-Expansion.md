@@ -4,17 +4,37 @@ The tasty expansion is the portion of NCOUTO that adds some extra foods to the a
 
 ## Pancake Blades
 The pancake blades have their name because they work perfectly for "pancake" turbines, that is, turbines with a 1-long shaft.
-Every blade is crafted by surrounding a base NCO blade with pancakes!
+Pancake blades require a couple steps before being crafted. First, a pancake core blade must be crafted. The recipe is as follows:
 
+![](https://cdn.discordapp.com/attachments/745257089357709402/762282650798653450/pancakecore.png)
+
+(4 of steel, extreme and sic-sic blades, along with 32 pancakes in an Assembler, for 240 seconds at 40 RF/t)
+
+Then, the pancake blade is crafted using this recipe:
+
+![](https://cdn.discordapp.com/attachments/745257089357709402/762282654573527050/pancakeblade.png)
+
+(4 base blades in the corners, HSLA steel in the middle, and 4 pancake cores in the remaining slots)
+
+Some custom blades have been made using base NC alloys. These base blades are crafted just like base NCO blades (example of Hard Carbon blade below).
+
+![](https://cdn.discordapp.com/attachments/745257089357709402/762282652446752768/customblades.png)
+
+
+Stats of all the pancake blades:
 |Blade Name|Base Blade|Efficiency|Expansion|Ideal Fuel|
 |---|---|---|---|---|
-|Steelcake|Steel|105%|200%|Steam (from any other mod), Low Pressure Steam|
-|Extremecake|Extreme|105%|400%|High Pressure Steam|
-|SiC-SiC Ceramic Matrix Cake|SiC-SiC CMC|105%|1600%|SuperCritical Steam (Moar Reactor Functionality addon by QuantumTraverse)|
-|Hard Carbon Cake|Hard Carbon*|105%|300%|CO2, Helium (with Steelcake) *requires MRF addon*|
-|Thermoconducting Cake|Thermoconducting*|105%|500%|Argon *requires MRF addon & QMD*|
+|Steelcake|Steel|100%|200%|Steam, LPS, Argon*|
+|HCCake|Hard Carbon|108%|300%|Carbon Dioxide|
+|ExtremeCake|Extreme|106%|400%|HPS, Helium|
+|TCCake|Thermoconducting|108%|500%|Krypton*|
+|FeBCake|Ferroboron|108%|600%|Xenon*|
+|ToughCake|Tough|116%|800%|Supercritical CO2*, Neon*|
+|SiCCake|SiC-SiC|120%|1600%|Supercritical Steam*|
 
-*HC blade is crafted in alloy smelter using 2 HC alloy ingots and 1 Steel blade, TC blade is the same, with TC ingots instead.
+
+*Moar Reactor Functionality (MRF) addon required
+
 
 ## Foods
 
