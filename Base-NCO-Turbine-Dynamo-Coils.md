@@ -35,7 +35,7 @@ All coils are crafted like the default coils, the liquid coils are crafted in a 
 |Obsidian|1 Carobbiite and 1 Silver|109%||
 |Eutectic NaK|2 Axial Connectors|101%|Liquid Coil. 1296mb of eutectic NaK|
 |Corium|1 Connector|95%|Liquid Coil. 1000mb of Corium.         Emits 15 uRad/t.|
-|Endstone|2 Connectors and 1 Magnesium|117%||
+|Endstone|2 Connectors and 1 Magnesium|113%||
 |Prismarine|1 Beryllium and 1 Connector|108%||
 |Purpur|1 Eutectic NaK|106%||
 |Lead|1 Nether Brick and 1 Silver|114%||
