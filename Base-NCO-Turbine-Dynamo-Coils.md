@@ -47,5 +47,18 @@ All coils are crafted like the default coils, the liquid coils are crafted in a 
 |Slimy|1 Obsidian|115%||
 |Tin|2 Graphite|109%||
 |S'more|1 Thermoconducting|120%||
+|HSLA|2 Casing|104%||
+|SiC-SiC CMC|1 Casing + 1 Coil|103%||
+|Steel|1 Copper + 1 Connector|107%||
+|Boron Nitride|1 Magnesium + 1 Connector|108%||
+|Boron Arsenide|1 Boron + 1 Arsenic|110%||
+|Rhodochrosite|1 Helium + 1 Connector|114%||
+|Zirconium|1 Gold + 1 Connector|109%||
+|Ferroboron|2 Magnesium|101%||
+|Tough|1 Ferroboron|105%||
+|Extreme|1 Tough + 1 Graphite|114%||
+|Magnesium Diboride|1 Extreme + 1 Graphite|118%||
+|Lithium Manganese Dioxide|1 Magnesium Diboride|122%||
+
 
 
